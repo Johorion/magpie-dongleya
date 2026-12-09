@@ -1,0 +1,52 @@
+{
+  "name": "magpie-dongleya",
+  "version": "0.1.2",
+  "description": "magpie / OpenCode 供应商插件：反代「懂了鸭」（dongleya.qq.com）的 AI 模型网关。本机浏览器登录态（Local Storage 抠 eureka_token）、11 个模型可选（DeepSeek / Hunyuan / MiniMax / Kimi / GLM）、积分与下载/水印额度读取、每日自动签到与手动签到按钮。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "dongleya-core.mjs",
+    "README.md",
+    "LICENSE",
+    "icon.png"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "provider",
+    "auth",
+    "dongleya",
+    "懂了鸭"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-dongleya.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-dongleya/issues"
+  },
+  "homepage": "https://github.com/Johorion/magpie-dongleya#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "magpie": {
+    "name": "懂了鸭 内置模型",
+    "icon": "https://raw.githubusercontent.com/Johorion/magpie-dongleya/main/icon.png",
+    "maxConcurrency": 4,
+    "providers": [
+      "dongleya"
+    ],
+    "summary": {
+      "zh": "反代本机「懂了鸭」的 AI 模型网关（DeepSeek V4.1/V4 Pro、Hunyuan、MiniMax、Kimi K3.1、GLM 5.4 等）；本机浏览器登录态自动读取，积分/下载/水印额度卡片，每日自动签到。",
+      "en": "Reverse-proxy the local Dongleya AI models (DeepSeek, Hunyuan, MiniMax, Kimi, GLM) through the browser login state; credits and daily check-in card."
+    }
+  }
+}
